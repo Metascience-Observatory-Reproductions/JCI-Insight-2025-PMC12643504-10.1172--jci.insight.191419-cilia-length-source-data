@@ -12,6 +12,10 @@
 Louise F. Kimura, Orhi Esarte Palomero, Megan Larmore, Paul G. DeCaen, Thuy N. Vien. "Molecular pathology and cystogenic propensity of the ADPKD Taiwan founder variant". *JCI Insight* 2025, volume 10, issue 21, article e191419.
 DOI: <https://doi.org/10.1172/jci.insight.191419> · Europe PMC: <https://europepmc.org/article/PMC/PMC12643504>
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 The values are in sheet `Fig5B` of `jciinsight-10-191419-s083.xlsx` (the paper's "Supporting data values"; the file is not redistributed here, see `sources/`). The sheet has five `Length_*` columns (356, 199, 91, 277 and 211 values) and five `Density_*` columns (36 values each). `JCI-Insight-2025-PMC12643504-10.1172--jci.insight.191419-cilia-length-source-data.csv` is a transcription of the whole sheet (non-breaking spaces in the headers written as ordinary spaces; one added `sheet_row` column).
@@ -200,7 +204,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding support). "Ruth L. Kirschstein NRSA individual postdoctoral fellowship (F32DK137477-01A1 to OEP). Northwestern University KUH training grants (U2CDK129917 and TL1DK132769 to OEP). National Institute of Diabetes and Digestive and Kidney Diseases (R01 DK123463-01 and R01 DK131118-01 to PGD). Sao Paulo Research Foundation (FAPESP-2019/26414-2 to LFK)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
