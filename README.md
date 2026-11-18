@@ -200,3 +200,7 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding support). "Ruth L. Kirschstein NRSA individual postdoctoral fellowship (F32DK137477-01A1 to OEP). Northwestern University KUH training grants (U2CDK129917 and TL1DK132769 to OEP). National Institute of Diabetes and Digestive and Kidney Diseases (R01 DK123463-01 and R01 DK131118-01 to PGD). Sao Paulo Research Foundation (FAPESP-2019/26414-2 to LFK)."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
